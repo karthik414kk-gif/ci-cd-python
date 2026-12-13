@@ -6,6 +6,7 @@ PRODUCTS = [
     {"name": "Mechanical Keyboard", "price": 120.00, "discount": 20},
     {"name": "USB-C Hub", "price": 49.99, "discount": 15},
     {"name": "Noise-Canceling Headphones", "price": 249.50, "discount": 10},
+    {"name": "4K Monitor", "price": 399.00, "discount": 25},
 ]
 
 
