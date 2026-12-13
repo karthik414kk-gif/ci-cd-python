@@ -5,4 +5,4 @@ def calculate_final_price(price: float, discount_percent: float) -> float:
         raise ValueError("Discount must be between 0 and 100")
 
     discount = price * (discount_percent / 100)
-    return round(price - discount, 2)
+    return round(price + discount, 2)
